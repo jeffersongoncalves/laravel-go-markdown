@@ -2,6 +2,10 @@
 
 # Laravel Go Markdown
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-markdown?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-markdown/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-markdown/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-markdown/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-markdown?style=flat-square)](LICENSE.md)
+
 GitHub-flavoured Markdown rendering for [Laravel for Go](https://go.laravel.com), built on [goldmark](https://github.com/yuin/goldmark):
 
 - tables, strikethrough, task lists, autolinks and footnotes;
